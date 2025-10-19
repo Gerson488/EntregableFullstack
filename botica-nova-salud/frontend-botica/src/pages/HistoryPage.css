@@ -1,0 +1,103 @@
+.history-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.history-container h2 {
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* --- Loader & mensaje vacío --- */
+.loading,
+.no-sales {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* --- Grid de ventas --- */
+.sales-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* --- Tarjeta de venta --- */
+.sale-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sale-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Cabecera de venta --- */
+.sale-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.sale-header h3 {
+  color: #222;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.sale-header .date {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* --- Detalles de venta --- */
+.sale-info p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.sale-info .amount {
+  font-weight: 700;
+  color: #28a745;
+}
+
+.sale-info ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.sale-info li {
+  background: #eef3ff;
+  margin-bottom: 6px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.qty {
+  color: #555;
+  font-weight: 600;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .history-container {
+    padding: 20px;
+  }
+}

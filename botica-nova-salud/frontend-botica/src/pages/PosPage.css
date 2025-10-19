@@ -1,0 +1,167 @@
+/* --- CONTENEDOR GENERAL --- */
+.pos-container {
+  display: flex;
+  gap: 30px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+  flex-wrap: wrap;
+}
+
+/* --- SECCIÓN PRODUCTOS --- */
+.product-section {
+  flex: 3;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 1.6rem;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 18px;
+}
+
+/* --- TARJETA PRODUCTO --- */
+.product-card {
+  background-color: #f8f9fa;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  border-color: #007bff;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.15);
+}
+
+.product-card h4 {
+  margin: 0 0 8px;
+  color: #212529;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: #007bff;
+  font-size: 1.1rem;
+}
+
+.product-card .stock {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* --- SECCIÓN CARRITO --- */
+.cart-section {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+}
+
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f1f3f5;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.cart-item:hover {
+  background-color: #e8f0fe;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-name {
+  font-weight: 600;
+  color: #212529;
+}
+
+.item-subtotal {
+  font-size: 0.9rem;
+  color: #007bff;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quantity-controls button {
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.quantity-controls button:hover {
+  background-color: #0056b3;
+}
+
+/* --- TOTAL Y BOTÓN --- */
+.total {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #212529;
+}
+
+.total span {
+  color: #007bff;
+  font-weight: 700;
+}
+
+.btn-complete {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #28a745;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.btn-complete:hover {
+  background-color: #218838;
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 900px) {
+  .pos-container {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,121 @@
+/* --- Contenedor general --- */
+.alerts-page {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 30px 40px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Encabezado --- */
+.alerts-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.alerts-header h1 {
+  color: #dc3545;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.alerts-header p {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+/* --- Tabla --- */
+.table-container {
+  overflow-x: auto;
+}
+
+.alerts-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.alerts-table th,
+.alerts-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.alerts-table th {
+  background-color: #f8f9fa;
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.alerts-table tbody tr {
+  background-color: #ffffff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.alerts-table tbody tr:hover {
+  background-color: #fff3f3;
+}
+
+/* --- Fila de bajo stock --- */
+.low-stock-row {
+  font-weight: 500;
+}
+
+.stock-number {
+  color: #ff6b00;
+  font-weight: 700;
+}
+
+/* --- Botones --- */
+.btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+.btn-review {
+  background-color: #007bff;
+}
+
+.btn-review:hover {
+  background-color: #005dc1;
+  transform: scale(1.05);
+}
+
+/* --- Sin alertas --- */
+.no-alerts {
+  text-align: center;
+  padding: 50px 20px;
+  color: #28a745;
+}
+
+.no-alerts h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+/* --- Responsivo --- */
+@media (max-width: 768px) {
+  .alerts-page {
+    padding: 20px;
+  }
+
+  .alerts-table th,
+  .alerts-table td {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+}
